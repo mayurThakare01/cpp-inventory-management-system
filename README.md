@@ -151,5 +151,5 @@ ID    Name                Category       Price     Quantity
 
 ## Author
 
-Shreyashi Raghuwanshi
-B.Tech Information Technology, Yeshwantrao Chavan College of Engineering, Nagpur
+Mayur Thakare
+Yeshwantrao Chavan College of Engineering, Nagpur
