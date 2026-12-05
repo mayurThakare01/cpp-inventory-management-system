@@ -1,0 +1,30 @@
+# Compiled binaries
+inventory
+inventory.exe
+*.exe
+*.out
+*.o
+*.obj
+
+# Build directories
+build/
+bin/
+obj/
+
+# IDE / editor files
+.vscode/
+.vs/
+*.suo
+*.user
+.idea/
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Generated bill logs (keep bills/.gitkeep so the folder still exists on GitHub)
+bills/*.txt
+
+# Note: data/products.csv is intentionally NOT ignored — it ships as sample
+# data so the app has something to load on first run.
